@@ -36399,5 +36399,29 @@
     "openSourceProvider": "Internet Archive (Full Open Access)",
     "fileSize": "1.9 MB",
     "downloadCount": 3630
+  },
+  {
+    "id": "exposure-treatments-for-anxiety-disorders",
+    "slug": "exposure-treatments-for-anxiety-disorders",
+    "title": "Exposure Treatments for Anxiety Disorders",
+    "author": "Johan Rosqvist",
+    "authorSlug": "johan-rosqvist",
+    "year": 2005,
+    "genre": "Self-help",
+    "pages": 310,
+    "rating": 5,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/1222963-L.jpg",
+    "colorIndex": 2,
+    "synopsis": "A celebrated work of Self-help by Johan Rosqvist. Published in 2005.",
+    "readOnlineUrl": "https://archive.org/stream/exposuretreatmen0000rosq",
+    "previewUrl": "https://archive.org/details/exposuretreatmen0000rosq",
+    "downloadUrl": "https://archive.org/download/exposuretreatmen0000rosq/exposuretreatmen0000rosq.epub",
+    "downloadPdfUrl": "https://archive.org/download/exposuretreatmen0000rosq/exposuretreatmen0000rosq.pdf",
+    "downloadEpubUrl": "https://archive.org/download/exposuretreatmen0000rosq/exposuretreatmen0000rosq.epub",
+    "isPublicDomain": false,
+    "openSourceProvider": "Internet Archive (Full Open Access)",
+    "fileSize": "1.7 MB",
+    "downloadCount": 2920
   }
 ]
