@@ -36855,5 +36855,29 @@
     "openSourceProvider": "Internet Archive (Full Open Access)",
     "fileSize": "3.0 MB",
     "downloadCount": 6470
+  },
+  {
+    "id": "die-verwandlung",
+    "slug": "die-verwandlung",
+    "title": "Die Verwandlung",
+    "author": "Franz Kafka",
+    "authorSlug": "franz-kafka",
+    "year": 1915,
+    "genre": "Classic Literature",
+    "pages": 280,
+    "rating": 4,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/12820198-L.jpg",
+    "colorIndex": 0,
+    "synopsis": "A celebrated work of Classic Literature by Franz Kafka. Published in 1915.",
+    "readOnlineUrl": "https://archive.org/stream/lamtamorphosedes0000fran",
+    "previewUrl": "https://archive.org/details/lamtamorphosedes0000fran",
+    "downloadUrl": "https://archive.org/download/lamtamorphosedes0000fran/lamtamorphosedes0000fran.epub",
+    "downloadPdfUrl": "https://archive.org/download/lamtamorphosedes0000fran/lamtamorphosedes0000fran.pdf",
+    "downloadEpubUrl": "https://archive.org/download/lamtamorphosedes0000fran/lamtamorphosedes0000fran.epub",
+    "isPublicDomain": true,
+    "openSourceProvider": "Internet Archive (Public Domain Archive)",
+    "fileSize": "1.2 MB",
+    "downloadCount": 1500
   }
 ]
