@@ -37094,5 +37094,29 @@
     "openSourceProvider": "Internet Archive (Full Open Access)",
     "fileSize": "1.4 MB",
     "downloadCount": 2210
+  },
+  {
+    "id": "long-live-the-king",
+    "slug": "long-live-the-king",
+    "title": "Long Live the King!",
+    "author": "Mary Roberts Rinehart",
+    "authorSlug": "mary-roberts-rinehart",
+    "year": 1917,
+    "genre": "Historical Fiction",
+    "pages": 355,
+    "rating": 5,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/5837987-L.jpg",
+    "colorIndex": 5,
+    "synopsis": "A celebrated work of Historical Fiction by Mary Roberts Rinehart. Published in 1917.",
+    "readOnlineUrl": "https://archive.org/stream/longliveking00rine",
+    "previewUrl": "https://archive.org/details/longliveking00rine",
+    "downloadUrl": "https://archive.org/download/longliveking00rine/longliveking00rine.epub",
+    "downloadPdfUrl": "https://archive.org/download/longliveking00rine/longliveking00rine.pdf",
+    "downloadEpubUrl": "https://archive.org/download/longliveking00rine/longliveking00rine.epub",
+    "isPublicDomain": true,
+    "openSourceProvider": "Internet Archive (Public Domain Archive)",
+    "fileSize": "2.5 MB",
+    "downloadCount": 5050
   }
 ]
