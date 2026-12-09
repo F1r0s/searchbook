@@ -37166,5 +37166,29 @@
     "openSourceProvider": "Internet Archive (Full Open Access)",
     "fileSize": "3.0 MB",
     "downloadCount": 6470
+  },
+  {
+    "id": "representation-du-monde-chez-l-enfant",
+    "slug": "representation-du-monde-chez-l-enfant",
+    "title": "Représentation du monde chez l'enfant",
+    "author": "Jean Piaget",
+    "authorSlug": "jean-piaget",
+    "year": 1929,
+    "genre": "Psychology",
+    "pages": 370,
+    "rating": 4,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/7147659-L.jpg",
+    "colorIndex": 6,
+    "synopsis": "A celebrated work of Psychology by Jean Piaget. Published in 1929.",
+    "readOnlineUrl": "https://archive.org/stream/childsconception01piag",
+    "previewUrl": "https://archive.org/details/childsconception01piag",
+    "downloadUrl": "https://archive.org/download/childsconception01piag/childsconception01piag.epub",
+    "downloadPdfUrl": "https://archive.org/download/childsconception01piag/childsconception01piag.pdf",
+    "downloadEpubUrl": "https://archive.org/download/childsconception01piag/childsconception01piag.epub",
+    "isPublicDomain": true,
+    "openSourceProvider": "Internet Archive (Public Domain Archive)",
+    "fileSize": "2.7 MB",
+    "downloadCount": 5760
   }
 ]
