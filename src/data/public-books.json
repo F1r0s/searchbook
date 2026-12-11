@@ -37190,5 +37190,29 @@
     "openSourceProvider": "Internet Archive (Public Domain Archive)",
     "fileSize": "2.7 MB",
     "downloadCount": 5760
+  },
+  {
+    "id": "the-fourth-protocol",
+    "slug": "the-fourth-protocol",
+    "title": "The Fourth Protocol",
+    "author": "Frederick Forsyth",
+    "authorSlug": "frederick-forsyth",
+    "year": 1984,
+    "genre": "Thriller",
+    "pages": 295,
+    "rating": 4.5,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/7155689-L.jpg",
+    "colorIndex": 1,
+    "synopsis": "A celebrated work of Thriller by Frederick Forsyth. Published in 1984.",
+    "readOnlineUrl": "https://archive.org/stream/czwartyprotokol0000fred",
+    "previewUrl": "https://archive.org/details/czwartyprotokol0000fred",
+    "downloadUrl": "https://archive.org/download/czwartyprotokol0000fred/czwartyprotokol0000fred.epub",
+    "downloadPdfUrl": "https://archive.org/download/czwartyprotokol0000fred/czwartyprotokol0000fred.pdf",
+    "downloadEpubUrl": "https://archive.org/download/czwartyprotokol0000fred/czwartyprotokol0000fred.epub",
+    "isPublicDomain": false,
+    "openSourceProvider": "Internet Archive (Full Open Access)",
+    "fileSize": "1.4 MB",
+    "downloadCount": 2210
   }
 ]
