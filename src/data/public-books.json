@@ -37332,5 +37332,29 @@
     "openSourceProvider": "Internet Archive (Full Open Access)",
     "fileSize": "3.0 MB",
     "downloadCount": 6470
+  },
+  {
+    "id": "the-wheel-spins",
+    "slug": "the-wheel-spins",
+    "title": "The wheel spins",
+    "author": "Ethel Lina White",
+    "authorSlug": "ethel-lina-white",
+    "year": 1936,
+    "genre": "Thriller",
+    "pages": 295,
+    "rating": 4.5,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/10822259-L.jpg",
+    "colorIndex": 1,
+    "synopsis": "A celebrated work of Thriller by Ethel Lina White. Published in 1936.",
+    "readOnlineUrl": "https://archive.org/stream/bwb_KS-282-815",
+    "previewUrl": "https://archive.org/details/bwb_KS-282-815",
+    "downloadUrl": "https://archive.org/download/bwb_KS-282-815/bwb_KS-282-815.epub",
+    "downloadPdfUrl": "https://archive.org/download/bwb_KS-282-815/bwb_KS-282-815.pdf",
+    "downloadEpubUrl": "https://archive.org/download/bwb_KS-282-815/bwb_KS-282-815.epub",
+    "isPublicDomain": false,
+    "openSourceProvider": "Internet Archive (Full Open Access)",
+    "fileSize": "1.4 MB",
+    "downloadCount": 2210
   }
 ]
