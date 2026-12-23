@@ -37356,5 +37356,29 @@
     "openSourceProvider": "Internet Archive (Full Open Access)",
     "fileSize": "1.4 MB",
     "downloadCount": 2210
+  },
+  {
+    "id": "the-house-on-the-cliff",
+    "slug": "the-house-on-the-cliff",
+    "title": "The House on the Cliff",
+    "author": "Leslie McFarlane",
+    "authorSlug": "leslie-mcfarlane",
+    "year": 1927,
+    "genre": "Mystery And Detective Stories",
+    "pages": 385,
+    "rating": 4.5,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/13180440-L.jpg",
+    "colorIndex": 7,
+    "synopsis": "A celebrated work of Mystery And Detective Stories by Leslie McFarlane. Published in 1927.",
+    "readOnlineUrl": "https://archive.org/stream/houseoncliff2_2303_librivox",
+    "previewUrl": "https://archive.org/details/houseoncliff2_2303_librivox",
+    "downloadUrl": "https://archive.org/download/houseoncliff2_2303_librivox/houseoncliff2_2303_librivox.epub",
+    "downloadPdfUrl": "https://archive.org/download/houseoncliff2_2303_librivox/houseoncliff2_2303_librivox.pdf",
+    "downloadEpubUrl": "https://archive.org/download/houseoncliff2_2303_librivox/houseoncliff2_2303_librivox.epub",
+    "isPublicDomain": true,
+    "openSourceProvider": "Internet Archive (Public Domain Archive)",
+    "fileSize": "3.0 MB",
+    "downloadCount": 6470
   }
 ]
