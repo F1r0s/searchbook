@@ -37380,5 +37380,29 @@
     "openSourceProvider": "Internet Archive (Public Domain Archive)",
     "fileSize": "3.0 MB",
     "downloadCount": 6470
+  },
+  {
+    "id": "flickan-som-lekte-med-elden",
+    "slug": "flickan-som-lekte-med-elden",
+    "title": "Flickan som lekte med elden",
+    "author": "Stieg Larsson",
+    "authorSlug": "stieg-larsson",
+    "year": 2006,
+    "genre": "Adventure",
+    "pages": 310,
+    "rating": 5,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/8345016-L.jpg",
+    "colorIndex": 2,
+    "synopsis": "A celebrated work of Adventure by Stieg Larsson. Published in 2006.",
+    "readOnlineUrl": "https://archive.org/stream/hanaarahshesihka0000lars",
+    "previewUrl": "https://archive.org/details/hanaarahshesihka0000lars",
+    "downloadUrl": "https://archive.org/download/hanaarahshesihka0000lars/hanaarahshesihka0000lars.epub",
+    "downloadPdfUrl": "https://archive.org/download/hanaarahshesihka0000lars/hanaarahshesihka0000lars.pdf",
+    "downloadEpubUrl": "https://archive.org/download/hanaarahshesihka0000lars/hanaarahshesihka0000lars.epub",
+    "isPublicDomain": false,
+    "openSourceProvider": "Internet Archive (Full Open Access)",
+    "fileSize": "1.7 MB",
+    "downloadCount": 2920
   }
 ]
