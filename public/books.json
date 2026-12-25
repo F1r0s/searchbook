@@ -37404,5 +37404,29 @@
     "openSourceProvider": "Internet Archive (Full Open Access)",
     "fileSize": "1.7 MB",
     "downloadCount": 2920
+  },
+  {
+    "id": "physiologie-du-gout-ou-meditations-de-gastronomie-transcendante-ouvrage-theorique-historique-et-a-l-ordre-du-jour-dedie-aux-gastronomes-parisiens",
+    "slug": "physiologie-du-gout-ou-meditations-de-gastronomie-transcendante-ouvrage-theorique-historique-et-a-l-ordre-du-jour-dedie-aux-gastronomes-parisiens",
+    "title": "Physiologie du goût, ou, Méditations de gastronomie transcendante, ouvrage théorique, historique et à l'ordre du jour, dédié aux gastronomes parisiens",
+    "author": "Jean Anthelme Brillat-Savarin",
+    "authorSlug": "jean-anthelme-brillat-savarin",
+    "year": 2020,
+    "genre": "Philosophy",
+    "pages": 340,
+    "rating": 4.5,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/5812168-L.jpg",
+    "colorIndex": 4,
+    "synopsis": "A celebrated work of Philosophy by Jean Anthelme Brillat-Savarin. Published in 2020.",
+    "readOnlineUrl": "https://archive.org/stream/physiologiedugou0000unse",
+    "previewUrl": "https://archive.org/details/physiologiedugou0000unse",
+    "downloadUrl": "https://archive.org/download/physiologiedugou0000unse/physiologiedugou0000unse.epub",
+    "downloadPdfUrl": "https://archive.org/download/physiologiedugou0000unse/physiologiedugou0000unse.pdf",
+    "downloadEpubUrl": "https://archive.org/download/physiologiedugou0000unse/physiologiedugou0000unse.epub",
+    "isPublicDomain": true,
+    "openSourceProvider": "Internet Archive (Public Domain Archive)",
+    "fileSize": "2.2 MB",
+    "downloadCount": 4340
   }
 ]
