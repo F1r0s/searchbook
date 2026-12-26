@@ -37428,5 +37428,29 @@
     "openSourceProvider": "Internet Archive (Public Domain Archive)",
     "fileSize": "2.2 MB",
     "downloadCount": 4340
+  },
+  {
+    "id": "il-principe",
+    "slug": "il-principe",
+    "title": "Il principe",
+    "author": "Niccolò Machiavelli",
+    "authorSlug": "niccolo-machiavelli",
+    "year": 1515,
+    "genre": "Fiction",
+    "pages": 280,
+    "rating": 4,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/12726168-L.jpg",
+    "colorIndex": 0,
+    "synopsis": "A celebrated work of Fiction by Niccolò Machiavelli. Published in 1515.",
+    "readOnlineUrl": "https://archive.org/stream/machiavelli00machuoft",
+    "previewUrl": "https://archive.org/details/machiavelli00machuoft",
+    "downloadUrl": "https://archive.org/download/machiavelli00machuoft/machiavelli00machuoft.epub",
+    "downloadPdfUrl": "https://archive.org/download/machiavelli00machuoft/machiavelli00machuoft.pdf",
+    "downloadEpubUrl": "https://archive.org/download/machiavelli00machuoft/machiavelli00machuoft.epub",
+    "isPublicDomain": true,
+    "openSourceProvider": "Internet Archive (Public Domain Archive)",
+    "fileSize": "1.2 MB",
+    "downloadCount": 1500
   }
 ]
