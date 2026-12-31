@@ -37524,5 +37524,29 @@
     "openSourceProvider": "Internet Archive (Public Domain Archive)",
     "fileSize": "2.5 MB",
     "downloadCount": 5050
+  },
+  {
+    "id": "exercitia-spiritualia",
+    "slug": "exercitia-spiritualia",
+    "title": "Exercitia spiritualia",
+    "author": "Saint Ignatius of Loyola",
+    "authorSlug": "saint-ignatius-of-loyola",
+    "year": 1548,
+    "genre": "Biography",
+    "pages": 430,
+    "rating": 4.5,
+    "status": "want_to_read",
+    "coverImage": "https://covers.openlibrary.org/b/id/8027976-L.jpg",
+    "colorIndex": 10,
+    "synopsis": "A celebrated work of Biography by Saint Ignatius of Loyola. Published in 1548.",
+    "readOnlineUrl": "https://archive.org/stream/TheSpiritualExercisesIgnatius",
+    "previewUrl": "https://archive.org/details/TheSpiritualExercisesIgnatius",
+    "downloadUrl": "https://archive.org/download/TheSpiritualExercisesIgnatius/TheSpiritualExercisesIgnatius.epub",
+    "downloadPdfUrl": "https://archive.org/download/TheSpiritualExercisesIgnatius/TheSpiritualExercisesIgnatius.pdf",
+    "downloadEpubUrl": "https://archive.org/download/TheSpiritualExercisesIgnatius/TheSpiritualExercisesIgnatius.epub",
+    "isPublicDomain": true,
+    "openSourceProvider": "Internet Archive (Public Domain Archive)",
+    "fileSize": "3.7 MB",
+    "downloadCount": 3400
   }
 ]
